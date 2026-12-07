@@ -6,7 +6,7 @@ UC Berkeley **CS 61A（Structure and Interpretation of Computer Programs）** �
 
 | 类别 | 内容 |
 | --- | --- |
-| Homework（课后作业） | [HW 04：Recursive Data](homeworks/hw04/) · [HW 05：List Mutation](homeworks/hw05/) |
+| Homework（课后作业） | [HW 04：Recursive Data](homeworks/hw04/) · [HW 05：List Mutation](homeworks/hw05/) · [HW 07：Gleam](homeworks/hw07/) |
 | Lab（实验练习） | [Lab 04：Linked Lists](labs/lab04/) · [Lab 05：Trees](labs/lab05/) · [Lab 06：Mutation](labs/lab06/) · [Lab 07：Iterators and Generators](labs/lab07/) |
 | Project（课程项目） | [Cats：计算机辅助打字软件](projects/cats/)，已完成 · [Ants：蚂蚁大战蜜蜂](projects/ants/)，已完成第 1–3 阶段 |
 
@@ -35,6 +35,7 @@ python cats.py -t
 
 - **HW 04 · Recursive Data**　链表与树的递归操作，以及基于递归数据结构的 Mobile 平衡判定。[代码](homeworks/hw04/hw04.py)
 - **HW 05 · List Mutation**　嵌套列表的原地修改、可变列表与链表的互操作。[代码](homeworks/hw05/hw05.py)
+- **HW 07 · Gleam**　用 Gleam 写的递归练习：快速幂、最小因子、按键函数取最小值与整数平方根、相邻成对判定，以及最长递增子列表。[代码](homeworks/hw07/src/hw07.gleam)
 
 ## Lab
 
