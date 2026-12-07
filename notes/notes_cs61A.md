@@ -23,3 +23,9 @@ If the object is an instance, then assignment sets an instance attribute
 4. Inheritance and Composition
 Inheritance is best for representing is-a relationships
 Composition is best for representing has-a relationships
+
+5. Imperative: Programs are instructions that updating memory
+   Object-oriented: Programs define objects that behave like entities they represent
+   Functional: Programs are data definitions and pure functions that generate data
+
+   functional programming are easy to parraelly run different parts
